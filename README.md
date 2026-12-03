@@ -1,8 +1,5 @@
 - 👋 Hi, I’m @jrmaugeri
-- 👀 I’m interested in natural sciences, and mathematics, and the intersection of the two.
-- 🌱 MS-Applied Data Sciences - Syracuse University, B.S. Biology / Psychology Dual-Degree - University of Rochester
-- 💞️ I’m looking to collaborate on data science projects of many kinds. 
-- 📫 How to reach me josephrmaugeri@gmail.com
+- Data Engineer & Analytics Professional | M.S. Applied Data Science | Building data products, automation, and decision-support systems with Python, SQL, and BI tools.
 
 <!---
 jrmaugeri/jrmaugeri is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
